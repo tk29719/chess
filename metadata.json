@@ -1,0 +1,6 @@
+{
+  "name": "Kingline",
+  "description": "Competitive chess arena with live matches, daily tactical puzzles, global leaderboards, and player performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
